@@ -1,5 +1,5 @@
 Package: groHMM
-Version: 1.48.0
+Version: 1.49.0
 Date: 2025-07-24
 Title: GRO-seq Analysis Pipeline
 Authors@R: c(person("Charles G.", "Danko", role = c("aut"),
